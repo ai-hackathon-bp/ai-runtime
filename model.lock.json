@@ -1,0 +1,11 @@
+{
+  "model": "qwen3-vl:2b-instruct-q4_K_M",
+  "manifestSha256": "afc393e3572c07db0bc84aa460d928a16c75f3fbb9ca9e0dccc4fbd2dafb573e",
+  "ollamaImage": "ollama/ollama:0.40.21@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd",
+  "license": "Apache-2.0",
+  "source": "https://ollama.com/library/qwen3-vl:2b-instruct-q4_K_M",
+  "contextTokens": 4096,
+  "maxImageEdge": 1280,
+  "parallelRequests": 1,
+  "localManifestSha256": "92dbba19ee0fa4e6b9ea6cb49cec6f790b236230bea650fe972e5333c0df7d56"
+}
