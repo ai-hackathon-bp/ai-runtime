@@ -54,3 +54,7 @@ For full live catalogs plus personalized local AI, use `sh scripts/start-live-da
 ## Shopping Twin upgrade
 
 The current personal profile, priced matching, durable semantic learning and bounded ingestion contract is in [database/docs/SHOPPING_TWIN.md](https://github.com/ai-hackathon-bp/database/blob/main/docs/SHOPPING_TWIN.md). Read [the task](docs/tasks/2026-12-05-shopping-twin-02.md) and [handoff](docs/handoffs/2026-12-05-shopping-twin-02.md) before further agent work. The default live deployment uses server-side `deepseek/deepseek-v4.1-flash` through OpenRouter; the local Ollama runtime remains optional.
+
+## Unified basket compatibility
+
+The unified catalog/store-basket release requires no runtime or model change. Server-side DeepSeek remains the default; optional Ollama is unchanged. Backend code owns canonical product identity, bounded semantic substitution batches, owner/context cache invalidation and deterministic pricing. No model generates or persists retailer prices. See [the canonical basket contract](https://github.com/ai-hackathon-bp/database/blob/main/docs/CANONICAL_BASKETS.md).
