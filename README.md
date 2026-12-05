@@ -1,4 +1,4 @@
-# BasketTwin optional local AI runtime
+# Shopping Twin optional local AI runtime
 
 The application now defaults to server-side DeepSeek through OpenRouter. This repository is optional for the legacy local mode; cloud setup is owned by database/docs/CLOUD_AI.md and needs no device model or GPU. Model pins and volumes are preserved.
 
@@ -50,3 +50,7 @@ The initializer now performs a short warmup before backend startup; the model st
 
 
 For full live catalogs plus personalized local AI, use `sh scripts/start-live-data.sh` (Windows `./scripts/start-live-data.ps1`) from the database repository. This now includes the AI overlay by default. Runtime pins/weights are unchanged; backend supplies owner-scoped context and validates catalog IDs. See [AI integration](https://github.com/ai-hackathon-bp/database/blob/main/docs/AI_INTEGRATION.md) and `frontend/scripts/verify-personalized-ai.mjs` for the real-model check.
+
+## Shopping Twin upgrade
+
+The current personal profile, priced matching, durable semantic learning and bounded ingestion contract is in [database/docs/SHOPPING_TWIN.md](https://github.com/ai-hackathon-bp/database/blob/main/docs/SHOPPING_TWIN.md). Read [the task](docs/tasks/2026-12-05-shopping-twin-02.md) and [handoff](docs/handoffs/2026-12-05-shopping-twin-02.md) before further agent work. The default live deployment uses server-side `deepseek/deepseek-v4.1-flash` through OpenRouter; the local Ollama runtime remains optional.

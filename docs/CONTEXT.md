@@ -1,3 +1,5 @@
+Latest 2026-12-05 (Windows): Shopping Twin implementation on codex/shopping-twin-02. Read [the current handoff](handoffs/2026-12-05-shopping-twin-02.md) and [task](tasks/2026-12-05-shopping-twin-02.md). V15 is applied/immutable; real cloud/live deployment at localhost:5173 and backend:8081. Final actual E2E/publication remains in progress. Older Linux catalog counts below are not this machine.
+
 # Current context
 
 2026-12-05: local-ai-01 introduces this fourth repository. Runtime integration is owned by Codex on codex/local-ai-01; see tasks/2026-12-05-local-ai-01.md and the final handoff for verification/commits.
