@@ -1,4 +1,6 @@
-# BasketTwin local AI runtime
+# BasketTwin optional local AI runtime
+
+The application now defaults to server-side DeepSeek through OpenRouter. This repository is optional for the legacy local mode; cloud setup is owned by database/docs/CLOUD_AI.md and needs no device model or GPU. Model pins and volumes are preserved.
 
 One Ollama process runs Qwen3-VL 2B Instruct Q4_K_M for image transcription and bounded catalog matching. No cloud API key is needed. The Spring Boot backend owns prompts, JSON validation, authorization, catalog constraints and business calculations. This repository owns the runtime and model lock, not a second application backend.
 
